@@ -24,7 +24,7 @@ A fast-paced Whack-a-Mole arcade game built with vanilla HTML, CSS, and JavaScri
 
 2\. Open `index.html` in any web browser.
 
-
+[click to view](https://minshida-latheef.github.io/mole-bash/)
 
 \## Tech Stack
 
