@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoleBash | Whack-a-Mole</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-wrapper">
+    <h1>MoleBash</h1>
+
+    <div class="scoreboard">
+      <div>Score: <strong id="score">0</strong></div>
+      <div>Time: <strong id="time-left">30</strong>s</div>
+    </div>
+
+    <div class="grid" id="grid">
+      <div class="hole" data-index="0"></div>
+      <div class="hole" data-index="1"></div>
+      <div class="hole" data-index="2"></div>
+      <div class="hole" data-index="3"></div>
+      <div class="hole" data-index="4"></div>
+      <div class="hole" data-index="5"></div>
+      <div class="hole" data-index="6"></div>
+      <div class="hole" data-index="7"></div>
+      <div class="hole" data-index="8"></div>
+    </div>
+
+    <button id="start-btn">Start Game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
